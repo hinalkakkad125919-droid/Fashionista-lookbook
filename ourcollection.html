@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashionista LookBook - Our Collection</title>
+
+    <style>
+        body {
+            background-color: #fff0f5;
+            color: #4B004B;
+            margin: 0;
+            font-family: "Times New Roman", Georgia, serif;
+        }
+        /* Navbar (same as homepage) */
+        
+        header {
+            background-color: #fcd6e7;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 25px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            flex-wrap: wrap;
+        }
+        
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex: 1;
+        }
+        
+        .logo-section img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid #d48aa3;
+        }
+        
+        .navbar-title {
+            flex: 2;
+            text-align: center;
+            color: #8B004B;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .search-account {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex: 1;
+            justify-content: flex-end;
+        }
+        
+        .search-account input[type="text"] {
+            padding: 5px 10px;
+            border-radius: 5px;
+            border: 1.5px solid #d48aa3;
+            outline: none;
+            font-family: "Times New Roman", Georgia, serif;
+        }
+        
+        .account-icon {
+            font-size: 22px;
+            color: #8B004B;
+            cursor: pointer;
+        }
+        
+        hr {
+            border: none;
+            height: 2px;
+            background-color: #d48aa3;
+            width: 100%;
+            margin: 0;
+        }
+        /* Main Heading */
+        
+        h2 {
+            text-align: center;
+            color: #8B004B;
+            font-size: 26px;
+            margin-top: 30px;
+        }
+        /* Subheading */
+        
+        h3 {
+            text-align: center;
+            color: #8B004B;
+            font-size: 22px;
+            margin-top: 15px;
+        }
+        /* Collection Grid */
+        
+        .collection-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 25px;
+            padding: 30px 10%;
+        }
+        
+        .card {
+            background-color: #fcd6e7;
+            border: 2px solid #d48aa3;
+            border-radius: 10px;
+            padding: 10px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: scale(1.05);
+        }
+        
+        .card img {
+            width: 100%;
+            height: 160px;
+            border-radius: 8px;
+            object-fit: cover;
+            border: 1.5px solid #d48aa3;
+        }
+        
+        .card p {
+            color: #8B004B;
+            font-size: 16px;
+            margin-top: 8px;
+            font-weight: bold;
+        }
+        /* Footer */
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            background-color: #fcd6e7;
+            color: #8B004B;
+            font-size: 15px;
+        }
+        
+        footer a {
+            color: #8B004B;
+            text-decoration: none;
+            margin: 0 8px;
+            font-weight: bold;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 900px) {
+            .navbar-title {
+                font-size: 20px;
+            }
+            .collection-grid {
+                grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            }
+            .card img {
+                height: 140px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo-section">
+            <img src="flcircle.png.png" alt="Logo">
+        </div>
+
+        <div class="navbar-title">FASHIONISTA LOOKBOOK</div>
+
+        <div class="search-account">
+            <input type="text" placeholder="Search...">
+            <span class="account-icon">👤</span>
+        </div>
+    </header>
+
+    <hr>
+
+    <!-- Page Headings -->
+    <h2>Pieces Curated Just For You</h2>
+    <h3>Our Collections</h3>
+
+    <!-- Collection Grid -->
+    <section class="collection-grid">
+        <div class="card">
+            <img src="dress1.jpg" alt="Style 1">
+            <p>Style 1</p>
+        </div>
+        <div class="card">
+            <img src="dress2.jpg" alt="Style 2">
+            <p>Style 2</p>
+        </div>
+        <div class="card">
+            <img src="dress3.jpg" alt="Style 3">
+            <p>Style 3</p>
+        </div>
+        <div class="card">
+            <img src="dress4.jpg" alt="Style 4">
+            <p>Style 4</p>
+        </div>
+        <div class="card">
+            <img src="dress.jpg" alt="Style 5">
+            <p>Style 5</p>
+        </div>
+        <div class="card">
+            <img src="blouses.jpg" alt="Style 6">
+            <p>Style 6</p>
+        </div>
+        <div class="card">
+            <img src="Princess Dress Photoshoot.jpg" alt="Style 7">
+            <p>Style 7</p>
+        </div>
+        <div class="card">
+            <img src="dress5.jpg" alt="Style 8">
+            <p>Style 8</p>
+        </div>
+        <div class="card">
+            <img src="dress6.jpg" alt="Style 9">
+            <p>Style 9</p>
+        </div>
+        <div class="card">
+            <img src="dress7.jpg" alt="Style 10">
+            <p>Style 10</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Contact Us |
+            <a href="#">Instagram</a> |
+            <a href="#">WhatsApp</a>
+        </p>
+        <p>©2025 Fashionista LookBook. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

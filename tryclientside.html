@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fashionista Lookbook</title>
+    <style>
+        /* Color Theme */
+        
+         :root {
+            --primary-maroon: #8B004B;
+            --accent-pink: #d48aa3;
+            --background-light: #fff0f5;
+            --text-dark: #4B004B;
+            --white: #fff;
+            --gold-accent: #c8a165;
+        }
+        
+        body {
+            background: var(--background-light);
+            color: var(--text-dark);
+            font-family: Georgia, serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 25px;
+            border-bottom: 2px solid var(--gold-accent);
+            background-color: var(--white);
+        }
+        /* Logo and menu */
+        
+        .menu-icon {
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary-maroon);
+        }
+        
+        .logo {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: none;
+        }
+        
+        .logo img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            border-radius: 60%;
+            /* keeps the circular look */
+            background: transparent;
+            /* ensures no pink halo */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .logo img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 10px rgba(200, 161, 101, 0.4);
+            /* subtle gold glow */
+        }
+        /* Header center title */
+        
+        .brand-title {
+            flex-grow: 1;
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: bold;
+            color: var(--primary-maroon);
+            font-style: italic;
+            letter-spacing: 1.5px;
+        }
+        /* Search + Profile */
+        
+        .search-profile {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .search-bar input {
+            padding: 6px 10px;
+            border: 1.5px solid var(--gold-accent);
+            border-radius: 20px;
+            outline: none;
+        }
+        
+        .profile-icon {
+            width: 28px;
+            height: 28px;
+            border: 2px solid var(--primary-maroon);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            color: var(--primary-maroon);
+        }
+        
+        main {
+            max-width: 1200px;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: 1fr 1.5fr 1fr;
+            gap: 20px;
+            align-items: start;
+        }
+        /* Left section */
+        
+        .left {
+            text-align: left;
+            padding: 15px;
+        }
+        
+        .left h2 {
+            font-style: italic;
+            color: var(--primary-maroon);
+            margin-bottom: 10px;
+        }
+        
+        .left p {
+            font-style: italic;
+            font-size: 0.95rem;
+        }
+        /* Center section (hero + about) */
+        
+        .center {
+            text-align: center;
+        }
+        
+        .hero-img {
+            background: var(--white);
+            border: 1.5px solid var(--accent-pink);
+            height: 280px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+        }
+        
+        .about {
+            background: var(--white);
+            padding: 20px;
+            border: 1.5px solid var(--accent-pink);
+            border-radius: 8px;
+        }
+        
+        .about h3 {
+            color: var(--primary-maroon);
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        
+        .about p {
+            font-size: 0.95rem;
+            color: #5a1a4d;
+            font-style: italic;
+        }
+        /* Right section */
+        
+        .latest {
+            padding: 15px;
+        }
+        
+        .latest h3 {
+            font-style: italic;
+            color: var(--primary-maroon);
+            margin-bottom: 15px;
+        }
+        
+        .outfits {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        
+        .outfit {
+            background: var(--accent-pink);
+            color: var(--white);
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .outfit:hover {
+            background: var(--gold-accent);
+            transform: scale(1.05);
+        }
+        /* Footer contact */
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            border-top: 2px solid var(--gold-accent);
+            color: var(--primary-maroon);
+        }
+        
+        footer p {
+            margin: 5px 0;
+            font-style: italic;
+        }
+        
+        footer a {
+            color: var(--primary-maroon);
+            text-decoration: none;
+            margin: 0 8px;
+            font-weight: bold;
+        }
+        
+        footer a:hover {
+            color: var(--accent-pink);
+        }
+        
+        @media (max-width: 900px) {
+            main {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .left,
+            .latest {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="menu-icon">&#9776;</div>
+
+        <!-- Updated Logo -->
+        <div class="logo">
+            <img src="c:\Users\HP\Desktop\fashionista website\flcircle.png.png" alt="Fashionista Lookbook Logo" />
+        </div>
+
+
+        <div class="brand-title">FASHIONISTA LOOKBOOK</div>
+
+        <div class="search-profile">
+            <div class="search-bar">
+                <input type="text" placeholder="Search" />
+            </div>
+            <div class="profile-icon">&#128100;</div>
+        </div>
+    </header>
+
+
+    <main>
+        <!-- Left -->
+        <div class="left">
+            <h2>Your Own Style, Own Story</h2>
+            <p>The styles that captivate your heart and make you stand out.</p>
+        </div>
+
+        <!-- Center -->
+        <div class="center">
+            <div class="hero-img">
+                <span>[ Hero Image ]</span>
+            </div>
+
+            <div class="about">
+                <h3>About the Brand</h3>
+                <p>Fashionista is a gentle blend of charm and elegance. Each piece tells a story of beauty, confidence, and the quiet strength of femininity – crafted to make you feel effortlessly graceful.</p>
+            </div>
+        </div>
+
+        <!-- Right -->
+        <div class="latest">
+            <h3>Latest Collection</h3>
+            <div class="outfits">
+                <div class="outfit">Outfit 1</div>
+                <div class="outfit">Outfit 2</div>
+                <div class="outfit">Outfit 3</div>
+                <div class="outfit">Outfit 4</div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Contact Us:</p>
+        <p><a href="#">Instagram</a> | <a href="#">WhatsApp</a></p>
+        <p>&copy; 2025 Fashionista Lookbook. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashionista LookBook - Our Story</title>
+
+    <style>
+        body {
+            background-color: #fff0f5;
+            color: #4B004B;
+            margin: 0;
+            font-family: "Times New Roman", Georgia, serif;
+        }
+        /* Navbar (same as all pages) */
+        
+        header {
+            background-color: #fcd6e7;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 25px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            flex-wrap: wrap;
+        }
+        
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex: 1;
+        }
+        
+        .logo-section img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid #d48aa3;
+        }
+        
+        .navbar-title {
+            flex: 2;
+            text-align: center;
+            color: #8B004B;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .search-account {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex: 1;
+            justify-content: flex-end;
+        }
+        
+        .search-account input[type="text"] {
+            padding: 5px 10px;
+            border-radius: 5px;
+            border: 1.5px solid #d48aa3;
+            outline: none;
+        }
+        
+        .account-icon {
+            font-size: 22px;
+            color: #8B004B;
+            cursor: pointer;
+        }
+        
+        hr {
+            border: none;
+            height: 2px;
+            background-color: #d48aa3;
+            margin: 0;
+        }
+        /* Heading and Story Paragraph */
+        
+        h2 {
+            text-align: center;
+            color: #8B004B;
+            margin-top: 40px;
+            font-size: 28px;
+        }
+        
+        .story-text {
+            width: 80%;
+            margin: 20px auto;
+            text-align: center;
+            font-size: 18px;
+            color: #4B004B;
+            line-height: 1.7;
+            background-color: #fcd6e7;
+            border: 2px solid #d48aa3;
+            border-radius: 10px;
+            padding: 25px;
+        }
+        /* Info Boxes */
+        
+        .info-boxes {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin: 50px 10%;
+        }
+        
+        .info-card {
+            background-color: #fcd6e7;
+            border: 2px solid #d48aa3;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            flex: 1 1 250px;
+            max-width: 300px;
+            box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .info-card:hover {
+            transform: scale(1.05);
+        }
+        
+        .info-card h3 {
+            color: #8B004B;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+        
+        .info-card p {
+            color: #4B004B;
+            font-size: 16px;
+        }
+        /* Footer */
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            background-color: #fcd6e7;
+            color: #8B004B;
+            font-size: 15px;
+        }
+        
+        footer a {
+            color: #8B004B;
+            text-decoration: none;
+            margin: 0 8px;
+            font-weight: bold;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 900px) {
+            .navbar-title {
+                font-size: 20px;
+            }
+            .story-text {
+                width: 90%;
+            }
+            .info-boxes {
+                margin: 30px 5%;
+                flex-direction: column;
+                align-items: center;
+            }
+            .info-card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo-section">
+            <img src="flcircle.png.png" alt="Logo">
+        </div>
+
+        <div class="navbar-title">FASHIONISTA LOOKBOOK</div>
+
+        <div class="search-account">
+            <input type="text" placeholder="Search...">
+            <span class="account-icon">👤</span>
+        </div>
+    </header>
+
+    <hr>
+
+    <!-- Main Content -->
+    <h2>Our Story✨</h2>
+
+    <div class="story-text">
+        <p>
+            Fashionista was born from a love for effortless style and confident expression. We believe fashion should feel personal — bold, soft, minimal, or loud — just like you. Every piece in our collection is designed to empower your everyday look with a touch
+            of elegance and individuality. It’s not just what you wear — it’s <i>how you own it.</i>
+        </p>
+    </div>
+
+    <!-- Info Boxes -->
+    <section class="info-boxes">
+        <div class="info-card">
+            <h3>Our Team</h3>
+            <p>Meet the creative minds behind Fashionista LookBook — designers, dreamers, and innovators bringing beauty to life.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Our Purpose</h3>
+            <p>We strive to make every individual feel confident and beautiful, with clothing that tells their unique story.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Happy Customers</h3>
+            <p>Our greatest reward is seeing you shine. Thousands of satisfied Fashionistas around the world trust our style.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Contact Us |
+            <a href="#">Instagram</a> |
+            <a href="#">WhatsApp</a>
+        </p>
+        <p>©2025 Fashionista LookBook. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

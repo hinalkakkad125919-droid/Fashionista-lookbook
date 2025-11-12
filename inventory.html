@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashionista LookBook - Inventory</title>
+
+    <style>
+        body {
+            background-color: #fff0f5;
+            color: #4B004B;
+            margin: 0;
+            font-family: "Times New Roman", Georgia, serif;
+        }
+        
+        h1 {
+            text-align: left;
+            padding: 15px 25px;
+            margin: 0;
+            background-color: #fcd6e7;
+            color: #8B004B;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        h2 {
+            text-align: center;
+            color: #8B004B;
+            font-size: 22px;
+            margin-top: 20px;
+        }
+        
+        hr {
+            border: none;
+            height: 2px;
+            background-color: #d48aa3;
+            width: 100%;
+            margin-top: 5px;
+        }
+        
+        table {
+            width: 60%;
+            margin: 30px auto;
+            border-collapse: separate;
+            border-spacing: 0;
+            background-color: #fcd6e7;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        th {
+            background-color: #d48aa3;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        
+        td {
+            text-align: center;
+            padding: 14px;
+            font-size: 15px;
+            color: #4B004B;
+            background-color: #ffffff;
+            border-bottom: 1px solid #fcd6e7;
+        }
+        
+        tr:last-child td {
+            border-bottom: none;
+        }
+        
+        tr:hover td {
+            background-color: #fde3ee;
+        }
+        
+        @media (max-width: 900px) {
+            table {
+                width: 90%;
+            }
+            h1 {
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            table {
+                width: 95%;
+                font-size: 14px;
+            }
+            th,
+            td {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>FASHIONISTA LOOKBOOK</h1>
+    <hr />
+
+    <h2>Inventory</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ITEM NAME</th>
+                <th>STOCK</th>
+                <th>STATUS</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Floral Maxi Dress</td>
+                <td>25</td>
+                <td>In Stock</td>
+            </tr>
+            <tr>
+                <td>Denim Jacket</td>
+                <td>0</td>
+                <td>Out of Stock</td>
+            </tr>
+            <tr>
+                <td>Summer Sandals</td>
+                <td>13</td>
+                <td>In Stock</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>

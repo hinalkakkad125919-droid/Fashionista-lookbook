@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashionista LookBook - Product Detail</title>
+
+    <style>
+        body {
+            background-color: #fff0f5;
+            color: #4B004B;
+            margin: 0;
+            font-family: "Times New Roman", Georgia, serif;
+        }
+        /* Navbar (same as all pages) */
+        
+        header {
+            background-color: #fcd6e7;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 25px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            flex-wrap: wrap;
+        }
+        
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex: 1;
+        }
+        
+        .logo-section img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid #d48aa3;
+        }
+        
+        .navbar-title {
+            flex: 2;
+            text-align: center;
+            color: #8B004B;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .search-account {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex: 1;
+            justify-content: flex-end;
+        }
+        
+        .search-account input[type="text"] {
+            padding: 5px 10px;
+            border-radius: 5px;
+            border: 1.5px solid #d48aa3;
+            outline: none;
+            font-family: "Times New Roman", Georgia, serif;
+        }
+        
+        .account-icon {
+            font-size: 22px;
+            color: #8B004B;
+            cursor: pointer;
+        }
+        
+        hr {
+            border: none;
+            height: 2px;
+            background-color: #d48aa3;
+            width: 100%;
+            margin: 0;
+        }
+        /* Product Section */
+        
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 40px 10%;
+            gap: 40px;
+        }
+        
+        .product-container img {
+            width: 350px;
+            height: auto;
+            border-radius: 10px;
+            border: 2px solid #d48aa3;
+        }
+        
+        .product-details {
+            flex: 1 1 350px;
+            background-color: #fcd6e7;
+            border: 2px solid #d48aa3;
+            border-radius: 10px;
+            padding: 25px;
+            box-sizing: border-box;
+        }
+        
+        .product-details h2 {
+            color: #8B004B;
+            font-size: 26px;
+            margin-top: 0;
+        }
+        
+        .product-details p {
+            font-size: 16px;
+            color: #4B004B;
+            margin: 8px 0;
+        }
+        
+        .price {
+            font-weight: bold;
+            color: #8B004B;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .btn {
+            display: block;
+            width: 100%;
+            margin-top: 10px;
+            padding: 10px 18px;
+            border-radius: 6px;
+            border: none;
+            font-family: "Times New Roman", Georgia, serif;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+            text-align: center;
+        }
+        
+        .btn-primary {
+            background-color: #d48aa3;
+            color: #fff;
+            border: 1px solid #d48aa3;
+        }
+        
+        .btn-primary:hover {
+            background-color: #8B004B;
+        }
+        
+        .btn-secondary {
+            background-color: #fff0f5;
+            color: #8B004B;
+            border: 1.5px solid #d48aa3;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #fcd6e7;
+        }
+        /* Reviews Section */
+        
+        .reviews {
+            width: 80%;
+            margin: 40px auto;
+        }
+        
+        .reviews h3 {
+            color: #8B004B;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+        
+        .review-card {
+            background-color: #fcd6e7;
+            border: 1.5px solid #d48aa3;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .review-card p {
+            margin: 5px 0;
+            color: #4B004B;
+        }
+        
+        .review-card strong {
+            color: #8B004B;
+        }
+        /* Footer */
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            background-color: #fcd6e7;
+            color: #8B004B;
+            font-size: 15px;
+        }
+        
+        footer a {
+            color: #8B004B;
+            text-decoration: none;
+            margin: 0 8px;
+            font-weight: bold;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 900px) {
+            .navbar-title {
+                font-size: 20px;
+            }
+            .product-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .product-details {
+                width: 90%;
+            }
+            .product-container img {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo-section">
+            <img src="flcircle.png.png" alt="Logo">
+        </div>
+
+        <div class="navbar-title">FASHIONISTA LOOKBOOK</div>
+
+        <div class="search-account">
+            <input type="text" placeholder="Search...">
+            <span class="account-icon">👤</span>
+        </div>
+    </header>
+
+    <hr>
+
+    <!-- Product Section -->
+    <section class="product-container">
+        <img src="dress.jpg" alt="Elegant Summer Dress">
+
+        <div class="product-details">
+            <h2>Elegant Summer Dress</h2>
+            <p class="price">₹1,499</p>
+            <p>This Elegant Summer Dress blends style and comfort perfectly, crafted with soft fabrics and floral tones to make your summer wardrobe effortlessly chic.</p>
+
+            <button class="btn btn-primary">Add to Closet</button>
+            <button class="btn btn-secondary" onclick="location.href='collection.html'">Back to Collection</button>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+        <h3>Customer Reviews</h3>
+
+        <div class="review-card">
+            <p><strong>Ananya:</strong> “Absolutely loved this dress! The fabric feels so soft and looks beautiful.” ⭐️⭐️⭐️⭐️⭐️</p>
+        </div>
+        <div class="review-card">
+            <p><strong>Riya:</strong> “Perfect summer outfit. Got so many compliments!” ⭐️⭐️⭐️⭐️⭐️</p>
+        </div>
+        <div class="review-card">
+            <p><strong>Meera:</strong> “Good fit and elegant design. Worth every rupee.” ⭐️⭐️⭐️⭐️</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Contact Us |
+            <a href="#">Instagram</a> |
+            <a href="#">WhatsApp</a>
+        </p>
+        <p>©2025 Fashionista LookBook. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

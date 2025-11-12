@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashionista LookBook - My Closet</title>
+
+    <style>
+        body {
+            background-color: #fff0f5;
+            color: #4B004B;
+            margin: 0;
+            font-family: "Times New Roman", Georgia, serif;
+        }
+        /* Navbar (same for all pages) */
+        
+        header {
+            background-color: #fcd6e7;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 25px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            flex-wrap: wrap;
+        }
+        
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex: 1;
+        }
+        
+        .logo-section img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid #d48aa3;
+        }
+        
+        .navbar-title {
+            flex: 2;
+            text-align: center;
+            color: #8B004B;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .search-account {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex: 1;
+            justify-content: flex-end;
+        }
+        
+        .search-account input[type="text"] {
+            padding: 5px 10px;
+            border-radius: 5px;
+            border: 1.5px solid #d48aa3;
+            outline: none;
+        }
+        
+        .account-icon {
+            font-size: 22px;
+            color: #8B004B;
+            cursor: pointer;
+        }
+        
+        hr {
+            border: none;
+            height: 2px;
+            background-color: #d48aa3;
+            margin: 0;
+        }
+        
+        h2,
+        h3 {
+            text-align: center;
+            color: #8B004B;
+        }
+        
+        h2 {
+            margin-top: 30px;
+            font-size: 26px;
+        }
+        
+        h3 {
+            font-size: 18px;
+            margin-top: 5px;
+            font-weight: normal;
+        }
+        /* Table Styling */
+        
+        table {
+            width: 80%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background-color: #fcd6e7;
+            border: 2px solid #d48aa3;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        th,
+        td {
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #d48aa3;
+        }
+        
+        th {
+            background-color: #d48aa3;
+            color: #fff;
+            font-size: 18px;
+        }
+        
+        td {
+            color: #4B004B;
+            font-size: 16px;
+            background: #fff0f5;
+        }
+        /* Buttons */
+        
+        .btn-container {
+            text-align: center;
+            margin: 25px;
+        }
+        
+        .btn {
+            background-color: #d48aa3;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            margin: 10px;
+            border-radius: 6px;
+            font-family: "Times New Roman", Georgia, serif;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        .btn:hover {
+            background-color: #8B004B;
+        }
+        /* Checkout Form */
+        
+        #checkoutForm {
+            display: none;
+            background-color: #fcd6e7;
+            border: 2px solid #d48aa3;
+            width: 70%;
+            margin: 30px auto;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        
+        #checkoutForm label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: #8B004B;
+        }
+        
+        #checkoutForm input,
+        #checkoutForm select,
+        #checkoutForm textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 12px;
+            border-radius: 5px;
+            border: 1.5px solid #d48aa3;
+            font-family: "Times New Roman", Georgia, serif;
+        }
+        
+        #checkoutForm .form-row {
+            display: flex;
+            gap: 12px;
+        }
+        
+        #checkoutForm .form-row .col {
+            flex: 1;
+        }
+        
+        #checkoutForm button {
+            display: block;
+            margin: 0 auto;
+            background-color: #d48aa3;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        
+        #checkoutForm button:hover {
+            background-color: #8B004B;
+        }
+        /* small validation message styling (optional) */
+        
+        .error {
+            color: #b0003a;
+            font-size: 13px;
+            margin-top: -10px;
+            margin-bottom: 10px;
+            display: none;
+        }
+        /* Footer */
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            background-color: #fcd6e7;
+            color: #8B004B;
+            font-size: 15px;
+        }
+        
+        footer a {
+            color: #8B004B;
+            text-decoration: none;
+            margin: 0 8px;
+            font-weight: bold;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media(max-width:900px) {
+            table {
+                width: 95%;
+            }
+            #checkoutForm {
+                width: 90%;
+            }
+            .navbar-title {
+                font-size: 20px;
+            }
+            #checkoutForm .form-row {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <div class="logo-section">
+            <img src="flcircle.png.png" alt="Logo">
+        </div>
+        <div class="navbar-title">FASHIONISTA LOOKBOOK</div>
+        <div class="search-account">
+            <input type="text" placeholder="Search...">
+            <span class="account-icon">👤</span>
+        </div>
+    </header>
+
+    <hr>
+
+    <!-- Page Title -->
+    <h2>My Closet💖</h2>
+    <h3>Where your favorite outfits await — your style, your story</h3>
+
+    <!-- Closet Table -->
+    <table>
+        <tr>
+            <th>Item</th>
+            <th>Price</th>
+            <th>Quantity</th>
+        </tr>
+        <tr>
+            <td>Elegant Summer Dress</td>
+            <td>₹2,499</td>
+            <!-- give quantity an id so we can validate it -->
+            <td><input id="itemQty" type="number" value="1" min="1" style="width:60px;"></td>
+        </tr>
+    </table>
+
+    <!-- Buttons -->
+    <div class="btn-container">
+        <button class="btn" onclick="updateCloset()">Update Closet</button>
+        <button class="btn" onclick="showCheckoutForm()">Proceed to Checkout</button>
+    </div>
+
+    <!-- Checkout Form -->
+    <form id="checkoutForm" onsubmit="return validateForm(event)">
+        <h2 style="text-align:center; color:#8B004B; margin-top:0;">Checkout Form</h2>
+
+        <div class="form-row">
+            <div class="col">
+                <label for="name">Full Name:</label>
+                <input id="name" type="text" placeholder="Enter your name">
+                <div id="errName" class="error">Please enter a valid name (letters and spaces only).</div>
+            </div>
+
+            <div class="col">
+                <label for="email">Email:</label>
+                <input id="email" type="email" placeholder="Enter your email">
+                <div id="errEmail" class="error">Please enter a valid email address.</div>
+            </div>
+        </div>
+
+        <label for="address">Address:</label>
+        <textarea id="address" rows="3" placeholder="Enter your address"></textarea>
+        <div id="errAddress" class="error">Please enter your address (at least 10 characters).</div>
+
+        <div class="form-row">
+            <div class="col">
+                <label for="itemSelect">Select Item:</label>
+                <select id="itemSelect">
+          <option value="">-- Select Item --</option>
+          <option value="Elegant Summer Dress">Elegant Summer Dress</option>
+        </select>
+                <div id="errItem" class="error">Please select the item you want to purchase.</div>
+            </div>
+
+            <div class="col">
+                <label for="payment">Payment Method:</label>
+                <select id="payment">
+          <option value="">-- Select Payment Method --</option>
+          <option value="card">Credit/Debit Card</option>
+          <option value="upi">UPI</option>
+          <option value="cod">Cash on Delivery</option>
+        </select>
+                <div id="errPayment" class="error">Please select a payment method.</div>
+            </div>
+        </div>
+
+        <label for="qtyConfirm">Quantity to Purchase:</label>
+        <input id="qtyConfirm" type="number" min="1" value="1" />
+        <div id="errQty" class="error">Please enter quantity (1 or more).</div>
+
+        <button type="submit">Submit Order</button>
+    </form>
+
+    <!-- Footer -->
+    <footer>
+        <p>Contact Us |
+            <a href="#">Instagram</a> |
+            <a href="#">WhatsApp</a>
+        </p>
+        <p>©2025 Fashionista LookBook. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // show checkout form and sync quantity
+        function showCheckoutForm() {
+            // ensure checkout qty starts with current table qty
+            const qty = document.getElementById('itemQty').value;
+            document.getElementById('qtyConfirm').value = qty >= 1 ? qty : 1;
+
+            document.getElementById('checkoutForm').style.display = 'block';
+            // hide any previous errors
+            hideAllErrors();
+            // scroll down
+            window.scrollTo({
+                top: document.body.scrollHeight,
+                behavior: 'smooth'
+            });
+        }
+
+        function updateCloset() {
+            // simple feedback - in real app you'd update cart data
+            alert('Closet updated.');
+        }
+
+        function hideAllErrors() {
+            const errs = document.querySelectorAll('.error');
+            errs.forEach(e => e.style.display = 'none');
+        }
+
+        function validateForm(e) {
+            e.preventDefault();
+
+            hideAllErrors();
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const address = document.getElementById('address').value.trim();
+            const item = document.getElementById('itemSelect').value;
+            const payment = document.getElementById('payment').value;
+            const qtyConfirm = parseInt(document.getElementById('qtyConfirm').value, 10);
+            const qtyTable = parseInt(document.getElementById('itemQty').value, 10);
+
+            // name: letters and spaces, at least 2 chars
+            const namePattern = /^[A-Za-z ]{2,}$/;
+            if (!namePattern.test(name)) {
+                document.getElementById('errName').style.display = 'block';
+                document.getElementById('name').focus();
+                return false;
+            }
+
+            // email: reasonable regex
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i;
+            if (!emailPattern.test(email)) {
+                document.getElementById('errEmail').style.display = 'block';
+                document.getElementById('email').focus();
+                return false;
+            }
+
+            // address: min length 10
+            if (address.length < 10) {
+                document.getElementById('errAddress').style.display = 'block';
+                document.getElementById('address').focus();
+                return false;
+            }
+
+            // item selection
+            if (!item) {
+                document.getElementById('errItem').style.display = 'block';
+                document.getElementById('itemSelect').focus();
+                return false;
+            }
+
+            // payment selection
+            if (!payment) {
+                document.getElementById('errPayment').style.display = 'block';
+                document.getElementById('payment').focus();
+                return false;
+            }
+
+            // quantity validations: confirm qty must be >=1 and should not exceed table quantity if you want
+            if (!Number.isInteger(qtyConfirm) || qtyConfirm < 1) {
+                document.getElementById('errQty').style.display = 'block';
+                document.getElementById('qtyConfirm').focus();
+                return false;
+            }
+
+            // optional: ensure qtyConfirm matches the quantity in closet table (sync)
+            if (qtyConfirm !== qtyTable) {
+                // ask user to confirm or auto-sync
+                if (!confirm('Quantity selected for checkout does not match closet quantity. Sync them?')) {
+                    document.getElementById('qtyConfirm').focus();
+                    return false;
+                } else {
+                    // sync table quantity to confirm quantity
+                    document.getElementById('itemQty').value = qtyConfirm;
+                }
+            }
+
+            // all validations passed
+            alert('Checkout successful! Thank you for shopping with Fashionista LookBook 💖');
+            // here you would typically submit the form to server
+            // for this demo just hide the form
+            document.getElementById('checkoutForm').style.display = 'none';
+            return true;
+        }
+    </script>
+</body>
+
+</html>
